@@ -1,1 +1,112 @@
 Welcome to **Influx** - the open source command management system, built to perform the heavy lifting behind **command syntax parsing** for you.
+
+This wiki serves as the main source of documentation for **developers** learning, expanding on or contributing to the Influx project. Other important locations include:
+* [Jenkins instance](http://dsh105.com/coming_soon) - Hosts automated builds of the Influx project
+* [JavaDocs](http://jd.dsh105.com/Influx) - API documentation
+
+# ![nav](http://assets.dsh105.com/wiki/influx/fa/black/arrows_30.png) Quick Navigation
+
+**It is highly recommended you begin your journey at the [Getting Started section](#getting-started)**.
+
+| [About](about) | [API](api) | [Contributing](contributing) |
+| -------------- | ---------- | ---------------------------- |
+| ![help](http://assets.dsh105.com/wiki/influx/fa/black/question-circle_80.png) | ![code](http://assets.dsh105.com/wiki/influx/fa/black/code_80.png) | ![cubes](http://assets.dsh105.com/wiki/influx/fa/black/cubes_80.png)
+| Learn about the Influx project | Read up on the official API documentation to learn how Influx works | Interested in improving an aspect of the project? Start here! |
+
+# ![code](http://assets.dsh105.com/wiki/influx/fa/black/code_30.png) Getting Started
+
+### Building
+
+Influx uses [Maven 3](http://maven.apache.org) to manage dependencies and project building. Simply run `mvn` in the appropriate directory to build this project locally. A complete `.JAR` file will be generated in the `target/` directory for you to use.
+
+### As a dependency
+
+Influx can be added as a dependency by adding the following to your project's `pom.xml` file:
+
+**Influx Maven repository:**
+
+```xml
+
+<repositories>
+
+    <!-- All other dependencies -->
+
+    <!-- Influx repo -->
+    <repository>
+        <id>dsh-repo</id>
+        <url>http://repo.dsh105.com/</url>
+    </repository>
+
+</repositories>
+```
+
+**Influx as a depdenency:**
+```xml
+<dependencies>
+
+    <!-- All other dependencies -->
+
+    <!-- Influx -->
+    <dependency>
+        <groupId>com.dsh105</groupId>
+        <artifactId>Influx</artifactId>
+        <!-- LATEST can be replaced with the desired version -->
+        <version>LATEST</version>
+        <!-- Shading will be covered later -->
+        <scope>compile</scope>
+    </dependency>
+
+</dependencies>
+```
+
+**It is also highly recommended** that Influx is **shaded** into the your own project package. This can be accomplished using the Maven Shade plugin. The following is an **example** of how this can be achieved. [For more detailed information, visit the documentation for the shade plugin](http://maven.apache.org/plugins/maven-shade-plugin/).
+
+```xml
+
+<!-- ... -->
+
+<build>
+
+    <!-- ... -->
+
+    <!-- Plugins -->
+    <plugins>
+
+        <!-- ... -->
+
+        <!-- Shade -->
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-shade-plugin</artifactId>
+            <version>2.1</version>
+            <executions>
+                <execution>
+                    <phase>package</phase>
+                    <goals>
+                        <goal>shade</goal>
+                    </goals>
+                    <configuration>
+                        <createDependencyReducedPom>false</createDependencyReducedPom>
+                        <artifactSet>
+                            <includes>
+                                <include>com.dsh105:Commodus</include>
+                            </includes>
+                        </artifactSet>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
+
+       <!-- ... -->
+
+    </plugins>
+
+    <!-- ... -->
+</build>
+
+<!-- ... -->
+```
+
+# ![nav](http://assets.dsh105.com/wiki/influx/fa/black/bullhorn_30.png) Need to talk to a human?
+
+Jump in IRC - [#dsh105 @ irc.esper.net](http://webchat.esper.net/?channels=#dsh105&prompt=1)! Remember that the developers of the project may not be active - **we have lives too!**
