@@ -1,4 +1,6 @@
-* [Home](home)
-* [Contributing](contributing)
-* [Learning to use Influx](api)
-    * Coming Soon
+# Influx Wiki
+
+* [[Home]]
+* [[Contributing]]
+* [[Learning to use Influx]]
+    * [[Coming Soon]]
