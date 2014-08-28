@@ -109,4 +109,4 @@ Influx can be added as a dependency by adding the following to your project's `p
 
 # ![nav](http://assets.dsh105.com/wiki/influx/fa/black/bullhorn_30.png) Need to talk to a human?
 
-Jump in IRC - [#dsh105 @ irc.esper.net](http://webchat.esper.net/?channels=#dsh105&prompt=1)! Remember that the developers of the project may not be active - **we have lives too!**
+[Feel free to talk to us about the project!](talk-to-us)
