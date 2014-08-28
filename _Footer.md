@@ -1,1 +1,1 @@
-Influx Wiki | Project maintained by DSH105 | [Live Chat (IRC)(http://webchat.esper.net/?channels=#dsh105&prompt=1)] | Images courtesy of [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
+Influx Wiki | Project maintained by DSH105 | [Live Chat (IRC)](http://webchat.esper.net/?channels=#dsh105&prompt=1) | Images courtesy of [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
