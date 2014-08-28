@@ -1,0 +1,1 @@
+Welcome to **Influx** - the open source command management system, built to perform the heavy lifting behind **command syntax parsing** for you.
