@@ -1,4 +1,4 @@
-* Home
-* Contributing
-* Learning to use Influx
-** Coming Soon
+* [Home](home)
+* [Contributing](contributing)
+* [Learning to use Influx](api)
+    * Coming Soon
