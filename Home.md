@@ -8,7 +8,7 @@ This wiki serves as the main source of documentation for **developers** learning
 
 **It is highly recommended you begin your journey at the [Getting Started section](#getting-started)**.
 
-| [About](about) | [API](api) | [Contributing](contributing) |
+| [[About]] | [[API]] | [[Contributing]] |
 | -------------- | ---------- | ---------------------------- |
 | ![help](http://assets.dsh105.com/wiki/influx/fa/black/question-circle_80.png) | ![code](http://assets.dsh105.com/wiki/influx/fa/black/code_80.png) | ![cubes](http://assets.dsh105.com/wiki/influx/fa/black/cubes_80.png)
 | Learn about the Influx project | Read up on the official API documentation to learn how Influx works | Interested in improving an aspect of the project? Start here! |
