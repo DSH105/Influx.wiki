@@ -3,7 +3,9 @@ If you feel that a specific feature or issue is not sufficiently addressed in In
 If you need any help or want to talk, come there are various methods of communication listed over on the **[[Talk to us]]** page.
 
 # Getting Started
-To contribute changes to Influx, first off make sure that you have a free [GitHub account](https://github.com/join). If you're familiar with Git and GitHub, skip straight over to my [general expectations](#general-expectations), [coding requirements](#code-requirements) and [Pull Request formatting expectations](#pull-request-formatting).
+To contribute changes to Influx, first off make sure that you have a free [GitHub account](https://github.com/join). If you're familiar with Git and GitHub, skip straight over to the following: ** * [General expectations](#general-expectations)
+* [Cod requirements](#code-requirements)
+* [Pull Request formatting](#pull-request-formatting).
 
 If you're not familiar with Git or GitHub, use the following guide to get started.
 * Fork the repository on GitHub
