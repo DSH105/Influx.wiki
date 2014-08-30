@@ -1,5 +1,7 @@
 Welcome to **Influx** - the open source command management system, built to perform the heavy lifting behind **command syntax parsing** for you.
 
+Influx is the continuation of [CommandManager v2.0](https://github.com/DSH105/CommandManager/). For more information on how to port your old command handlers over to Influx, see the [[porting from old code]] page**
+
 This wiki serves as the main source of documentation for **developers** learning, expanding on or contributing to the Influx project. Other important locations include:
 * [Jenkins instance](http://dsh105.com/coming_soon) - Hosts automated builds of the Influx project
 * [JavaDocs](http://jd.dsh105.com/Influx) - API documentation
@@ -59,7 +61,7 @@ Influx can be added as a dependency by adding the following to your project's `p
 </dependencies>
 ```
 
-**It is also highly recommended** that Influx is **shaded** into the your own project package. This can be accomplished using the Maven Shade plugin. The following is an **example** of how this can be achieved. [For more detailed information, visit the documentation for the shade plugin](http://maven.apache.org/plugins/maven-shade-plugin/).
+**It is also highly recommended** that Influx is **shaded** into your own project package. This can be accomplished using the Maven Shade plugin. The following is an **example** of how this can be achieved. [For more detailed information, visit the documentation for the shade plugin](http://maven.apache.org/plugins/maven-shade-plugin/).
 
 ```xml
 
