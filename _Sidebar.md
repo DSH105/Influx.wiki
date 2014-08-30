@@ -21,4 +21,4 @@
         * [[Bukkit registration]]
     * [[Exceptions]]
 * [Releases](../releases)
-* [[Porting from CommandManager v2.0]]
+* [[Porting from CommandManager]]
