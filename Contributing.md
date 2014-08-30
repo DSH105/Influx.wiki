@@ -8,14 +8,14 @@ To contribute changes to Influx, first off make sure that you have a free [GitHu
 * [Code requirements](#code-requirements)
 * [Pull Request formatting](#pull-request-formatting).
 
-If you're not familiar with Git or GitHub, use the following guide to get started.
+If you're not familiar with Git or GitHub:
 * Fork the repository on GitHub
 * Push your code to the forked repo and submit a Pull Request
 * Create a branch on your fork where you'll be making your changes, making sure that it is named appropriately
     * Creating a branch is as simple as doing the following:
         * `git branch branchName`
         * Then checkout the new branch with `git checkout branchName`
-    * Check for unnecessary whitespace with git diff --check before committing.
+    * Check for unnecessary whitespace with `git diff --check` before committing.
 
 # General Expectations
 * *Make sure that*:
