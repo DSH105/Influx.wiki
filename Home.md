@@ -1,6 +1,6 @@
 Welcome to **Influx** - the open source command management system, built to perform the heavy lifting behind **command syntax parsing** for you.
 
-Influx is the continuation of [CommandManager v2.0](https://github.com/DSH105/CommandManager/). For more information on how to port your old command handlers over to Influx, see the page on **[[porting from old code]]**
+Influx is the continuation of [CommandManager v2.0](https://github.com/DSH105/CommandManager/). For more information on how to port your old command handlers over to Influx, see the page on **[[porting from CommandManager]]**
 
 This wiki serves as the main source of documentation for **developers** learning, expanding on or contributing to the Influx project. Other important locations include:
 * [Jenkins instance](http://dsh105.com/coming_soon) - Hosts automated builds of the Influx project
