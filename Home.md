@@ -23,7 +23,11 @@ This wiki serves as the main source of documentation for **developers** learning
 
 ### Building
 
-Influx uses [Maven 3](http://maven.apache.org) to manage dependencies and project building. Simply run `mvn` in the appropriate directory to build this project locally. A complete `.JAR` file will be generated in the `target/` directory for you to use.
+```
+mvn clean install
+```
+
+Influx uses [Maven 3](http://maven.apache.org) to manage dependencies and project building. Simply run `mvn clean install` in the appropriate directory to build this project locally. A complete `.JAR` file will be generated in the `target/` directory for you to use.
 
 ### As a dependency
 
