@@ -31,7 +31,7 @@ Before we get started, there are some basic concepts which you should familiaris
 
 These terms will be mentioned and referred to throughout this wiki.
 
-# Annotations
+### Annotations
 
 Influx is primarily centred on variable-based syntax definition through a set of annotations. The following annotations will be referred to and explained further throughout this wiki:
 * `@Accept` - Defines the number of arguments a certain variable accepts.
