@@ -1,4 +1,4 @@
-Taking inspiration from [CommandManager v2.0][1], Influx is most powerful in its use of variable-oriented annotated command handlers registered to a central `InfluxManager`. If you're already familiar with CommandManager, most of the following concepts will be similar. Variable definition and verification in particular was a major drawback to CommandManager. From the beginning, Influx was built to combat this.
+Taking inspiration from [CommandManager v2.0][cmd-manager], Influx is most powerful in its use of variable-oriented annotated command handlers registered to a central manager. If you're already familiar with CommandManager, most of the concepts in Influx will be similar.
 
 # Overview
 
@@ -45,4 +45,4 @@ Influx is primarily centred on variable-based syntax definition through a set of
 * `@Priority` - Defines the priority of a command handler. Note: Higher priority commands will **always** be executed before those with a lower priority. `NORMAL` is the default for all command handlers.
 * `@Verify` - Defines a valid regular expression used to verify that a variable accepts a certain input.
 
-[1]: https://github.com/DSH105/CommandManager/
+[cmd-manager]: https://github.com/DSH105/CommandManager/
