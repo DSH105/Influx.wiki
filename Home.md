@@ -4,22 +4,22 @@
 
 Welcome to **Influx** - the open source command management system, built to perform the heavy lifting behind **command syntax parsing** for you.
 
-Influx is the continuation of **[CommandManager v2.0](https://github.com/DSH105/CommandManager/)**. For more information on how to port your old command handlers over to Influx, see the page on **[[porting from CommandManager]]**
+Influx is the continuation of **[CommandManager v2.0][cmd-manager]**. For more information on how to port your old command handlers over to Influx, see the page on **[[porting from CommandManager]]**
 
 This wiki serves as the main source of documentation for **developers** learning, expanding on or contributing to the Influx project. Other important locations include:
-* [Jenkins instance](http://dsh105.com/coming_soon) - Hosts automated builds of the Influx project
-* [JavaDocs](http://jd.dsh105.com/Influx) - API documentation
+* [Jenkins instance][ci] - Hosts automated builds of the Influx project
+* [JavaDocs][jd] - API documentation
 
-# ![nav](http://assets.dsh105.com/wiki/influx/fa/black/arrows_30.png) Quick Navigation
+# ![nav][arrows-30] Quick Navigation
 
 **It is highly recommended you begin your journey at the [Getting Started section](#getting-started)**.
 
-| [[About]] | [[API]] | [[Contributing]] |
-| -------------- | ---------- | ---------------------------- |
-| ![help](http://assets.dsh105.com/wiki/influx/fa/black/question-circle_80.png) | ![code](http://assets.dsh105.com/wiki/influx/fa/black/code_80.png) | ![cubes](http://assets.dsh105.com/wiki/influx/fa/black/cubes_80.png)
+|     [[About]]    |       [[API]]      |        [[Contributing]]       |
+| ---------------- | ------------------ | ----------------------------- |
+| ![help][help-80] |  ![code][code-80]  |      ![cubes][cubes-80]       |
 | Learn about the Influx project | Read up on the official API documentation to learn how Influx works | Interested in improving an aspect of the project? Start here! |
 
-# ![code](http://assets.dsh105.com/wiki/influx/fa/black/code_30.png) Getting Started
+# ![code][code-30] Getting Started
 
 ### Building
 
@@ -27,7 +27,7 @@ This wiki serves as the main source of documentation for **developers** learning
 mvn clean install
 ```
 
-Influx uses [Maven 3](http://maven.apache.org) to manage dependencies and project building. Simply run `mvn clean install` in the appropriate directory to build this project locally. A complete `.JAR` file will be generated in the `target/` directory for you to use.
+Influx uses [Maven 3][mvn] to manage dependencies and project building. Simply run `mvn clean install` in the appropriate directory to build this project locally. A complete `.JAR` file will be generated in the `target/` directory for you to use.
 
 ### As a dependency
 
@@ -69,7 +69,7 @@ Influx can be added as a dependency by adding the following to your project's `p
 </dependencies>
 ```
 
-**It is also highly recommended** that Influx is **shaded** into your own project package. This can be accomplished using the Maven Shade plugin. The following is an **example** of how this can be achieved. [For more detailed information, visit the documentation for the shade plugin](http://maven.apache.org/plugins/maven-shade-plugin/).
+**It is also highly recommended** that Influx is **shaded** into your own project package. This can be accomplished using the Maven Shade plugin. The following is an **example** of how this can be achieved. [For more detailed information, visit the documentation for the shade plugin][shade-plugin].
 
 ```xml
 
@@ -117,6 +117,19 @@ Influx can be added as a dependency by adding the following to your project's `p
 <!-- ... -->
 ```
 
-# ![nav](http://assets.dsh105.com/wiki/influx/fa/black/bullhorn_30.png) Need to talk to a human?
+## ![talk][horn-30] Need to talk to a human?
 
-[Feel free to talk to us about the project!](talk-to-us)
+[We'd love to talk to you](talk-to-us)
+
+[cmd-manager]: https://github.com/DSH105/CommandManager/
+[ci]: http://ci.dsh105.com/job/Influx
+[jd]: http://jd.dsh105.com/Influx
+[mvn]: http://maven.apache.org
+[shade-plugin]: http://maven.apache.org/plugins/maven-shade-plugin/
+
+[arrows-30]: http://assets.dsh105.com/wiki/influx/fa/black/arrows_30.png
+[code-30]: http://assets.dsh105.com/wiki/influx/fa/black/code_30.png
+[code-80]: http://assets.dsh105.com/wiki/influx/fa/black/code_80.png
+[cubes-80]: http://assets.dsh105.com/wiki/influx/fa/black/cubes_80.png
+[help-80]: http://assets.dsh105.com/wiki/influx/fa/black/question-circle_80.png
+[horn-30]: http://assets.dsh105.com/wiki/influx/fa/black/bullhorn_30.png
