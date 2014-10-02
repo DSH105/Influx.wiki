@@ -5,7 +5,7 @@ Taking inspiration from [CommandManager v2.0][cmd-manager], Influx is most power
 Before we get started, there are some basic concepts which you should familiarise yourself with:
 
 ### Managers
-* `InfluxMapping` is a collection of all commands, their `Description`s, bindings and `CommandCallable`s. Generally these will be generated for you, unless you wish to dispatch commands manually through a `CommandCallable`.
+* `InfluxMapping` is a collection of all commands, their `Description`s, bindings and `CommandInvoker`s. Generally these will be generated for you, unless you wish to dispatch commands manually through a `CommandInvoker`.
 * An `InfluxManager` is an extension of this mapping, providing the essential functions for a command to be dispatched. A manager is essential for registering commands through Influx. Various implementations of this class are available for you to make use of (e.g. `BukkitCommandManager` for use in a Bukkit plugin).
 * Influx has built-in support for Bukkit and facilitates the creation of your own (which will be discussed in great depth throughout this wiki). The API also facilitates achieving the same native support in your own standalone application.
 
@@ -13,14 +13,14 @@ Before we get started, there are some basic concepts which you should familiaris
 * `CommandListener`s refer to a class in which a set of commands are contained. All classes that are to register commands *must* implement the `CommandListener` interface.
 * Command handlers refer to each of the methods inside a `CommandListener`. Command handlers are identified by a `@Command` annotation (along with any other appropriate annotations listed below).
 * A `Description` is a collection of command metadata: shortened, extended and usage specifications. `Description`s do not store information about how a command is executed.
-* `Controller`s contain all available metadata for a command: a `Description`, `Syntax` and `CommandCallable`. The manager to which a command is registered generates this controller for you.
+* `Controller`s contain all available metadata for a command: a `Description`, `Syntax` and `CommandInvoker`. The manager to which a command is registered generates this controller for you.
 * Commands can be generated and registered to a manager using the `CommandBuilder`, which will be explored in greater depth later on. The builder works in a similar way to the StringBuilder, allowing fluid generation of a command.
 * `CommandContext` is provided to every command handler when executed and must be defined as the first parameter in a command handler. This provides access to the command executed, the consumed arguments for each of the command parameters and the command sender.
 * A `Responder` can be applied to a manager to provide responses for the range of command senders that the manager accepts. `Responder`s for a certain manager may not necessarily cover all sender types that are permitted to execute a command registered to a manager.
 * A `Dispatcher` selects and executes commands via their respective handlers when input is provided or a command event is fired (for Bukkit managers). You are not required to create a new `Dispatcher`; instead they are provided through the manager.
 * Managers utilised in Bukkit plugins are provided with a `Registry` to ensure that a Bukkit server is aware of commands registered with Influx and can call them appropriately. As with the `Dispatcher`, registries are provided through the manager and work right out of the box.
 * Influx also provides an expandable system of help provision. Various `HelpProvider`s are available for you to choose from depending on your needs.
-* `Converter`s provide an easy way for you to inject custom parameters into the bound parameters of your command handlers. `Converter`s and injected parameters will not be available if you decide to implement your commands through a `CommandCallable`.
+* `Converter`s provide an easy way for you to inject custom parameters into the bound parameters of your command handlers. `Converter`s and injected parameters will not be available if you decide to implement your commands through a `CommandInvoker`.
 
 ### Syntax
 * A `Syntax` is a composition of `Parameter`s in a specific order:
