@@ -2,3 +2,5 @@ While this wiki is still under construction, please observe the following classe
 * [Example commands](https://github.com/DSH105/Influx/blob/master/src/test/java/com/dsh105/influx/command/ExampleNest.java)
 * [Example Bukkit commands](https://github.com/DSH105/Influx/blob/master/src/test/java/com/dsh105/influx/command/BukkitNest.java)
 * [Invalid commands](https://github.com/DSH105/Influx/blob/master/src/test/java/com/dsh105/influx/command/InvalidNest.java) - do **NOT** do this
+
+Additionally, the unit testing included in Influx provides an example of [constructing your own manager](https://github.com/DSH105/Influx/blob/master/src/test/java/com/dsh105/influx/CommandManagementTest.java#L50-L78) and [dispatching commands](https://github.com/DSH105/Influx/blob/master/src/test/java/com/dsh105/influx/CommandManagementTest.java#L121-L130). Please note: for Bukkit plugins, command dispatching is handled for you (as long as the registration strategy is left for Influx to manage).
