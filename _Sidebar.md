@@ -1,7 +1,7 @@
 # Influx Wiki
 
 ### Quick Links
-* [Maven repo](http://repo.dsh105.com/com/dsh105/influx)
+* [Maven repo](http://repo.dsh105.com/com/dsh105/Influx)
 * [Continuous Integration](http://ci.dsh105.com/job/Influx)
 
 ### Pages
