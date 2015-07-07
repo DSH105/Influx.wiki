@@ -127,9 +127,9 @@ Influx can be added as a dependency by adding the following to your project's `p
 [mvn]: http://maven.apache.org
 [shade-plugin]: http://maven.apache.org/plugins/maven-shade-plugin/
 
-[arrows-30]: http://assets.dsh105.com/wiki/influx/fa/black/arrows_30.png
-[code-30]: http://assets.dsh105.com/wiki/influx/fa/black/code_30.png
-[code-80]: http://assets.dsh105.com/wiki/influx/fa/black/code_80.png
-[cubes-80]: http://assets.dsh105.com/wiki/influx/fa/black/cubes_80.png
-[help-80]: http://assets.dsh105.com/wiki/influx/fa/black/question-circle_80.png
-[horn-30]: http://assets.dsh105.com/wiki/influx/fa/black/bullhorn_30.png
+[arrows-30]: https://assets.dsh105.com/wiki/influx/fa/black/arrows_30.png
+[code-30]: https://assets.dsh105.com/wiki/influx/fa/black/code_30.png
+[code-80]: https://assets.dsh105.com/wiki/influx/fa/black/code_80.png
+[cubes-80]: https://assets.dsh105.com/wiki/influx/fa/black/cubes_80.png
+[help-80]: https://assets.dsh105.com/wiki/influx/fa/black/question-circle_80.png
+[horn-30]: https://assets.dsh105.com/wiki/influx/fa/black/bullhorn_30.png
